@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinchlight"
+description = "Control Windows with one hand and a webcam: point, pinch to click, pull to scroll, flick to turn the page."
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["version"]
+dependencies = ["numpy>=2.0", "pillow>=10.1", "av>=14", "onnxruntime>=1.20"]
+classifiers = ["License :: OSI Approved :: MIT License", "Operating System :: Microsoft :: Windows", "Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+eyes = ["torch>=2.5", "scipy>=1.13"]
+test = ["pytest>=8"]
+
+[project.gui-scripts]
+pinchlight = "pinchlight.__main__:main"
+
+[tool.setuptools]
+packages = ["pinchlight"]
+
+[tool.setuptools.package-data]
+pinchlight = ["models/*", "denylist.txt"]
+
+[tool.setuptools.dynamic]
+version = { attr = "pinchlight.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"

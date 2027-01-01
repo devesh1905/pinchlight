@@ -1,0 +1,199 @@
+# Windows in which Pinchlight lights up nothing and clicks nothing: payments, banks, sign-in codes, passwords, government ID.
+# Add your own lines. Without a readable list nothing is clicked anywhere.
+#
+#   name              a program, by its file name without .exe
+#   name/words        that program's windows with these words in the title; "*" is every program, "browser" is every browser
+#   site:host         a site and everything under it, in any browser
+#   site:host/path    only that part of a site
+#
+# In a browser, a page whose address cannot be read is left alone too. So are pages of browser extensions.
+
+# --- password managers, and Windows' own sign-in and security windows
+1Password
+Bitwarden
+Dashlane
+Enpass
+KeePass
+KeePassXC
+Keeper Password Manager
+keeperpasswordmanager
+LastPass
+NordPass
+Proton Pass
+ProtonPass
+RoboForm
+iCloudPasswords
+iCloud Passwords
+CredentialUIBroker
+Windows Security
+SecHealthUI
+SecurityHealthHost
+*/Credential Manager
+*/Stored User Names and Passwords
+site:passwords.google.com
+site:bitwarden.com
+site:bitwarden.eu
+site:1password.com
+site:1password.eu
+site:1password.ca
+site:lastpass.com
+site:dashlane.com
+site:keepersecurity.com
+site:keepersecurity.eu
+site:nordpass.com
+site:pass.proton.me
+site:enpass.io
+site:roboform.com
+site:icloud.com/passwords
+# the browser's own saved passwords and cards: brave://, chrome:// and edge:// alike
+site:password-manager
+site:wallet
+site:settings/passwords
+site:settings/payments
+site:settings/autofill
+site:settings/wallet
+site:settings/web3
+
+# --- sign-in codes
+Authy
+Authy Desktop
+WinAuth
+Ente Auth
+2fast
+site:authy.com
+site:auth.ente.io
+
+# --- banks. RBI moved Indian banks to addresses ending in .bank.in; the older ones follow
+site:bank.in
+site:sbi
+site:onlinesbi.com
+site:sbicard.com
+site:hdfcbank.com
+site:icicibank.com
+site:axisbank.com
+site:axisbank.co.in
+site:kotak.com
+site:indianbank.in
+site:indianbank.net.in
+site:iob.in
+site:iobnet.co.in
+site:canarabank.com
+site:canarabank.in
+site:unionbankofindia.co.in
+site:unionbankofindia.com
+site:pnbindia.in
+site:netpnb.com
+site:bankofbaroda.in
+site:bankofbaroda.com
+site:bobibanking.com
+site:bankofindia.co.in
+site:centralbankofindia.co.in
+site:centralbank.net.in
+site:idfcfirstbank.com
+site:idbibank.in
+site:idbibank.co.in
+site:indusind.com
+site:yesbank.in
+site:federalbank.co.in
+site:fednetbank.com
+site:southindianbank.com
+site:kvb.co.in
+site:cityunionbank.com
+site:onlinecub.net
+site:tmbnet.in
+site:rblbank.com
+site:bandhanbank.com
+site:aubank.in
+site:equitasbank.com
+site:ujjivansfb.in
+site:ippbonline.com
+site:airtel.in/bank
+site:jupiter.money
+site:fi.money
+browser/NetBanking
+browser/Net Banking
+browser/Internet Banking
+
+# --- payments, cards and wallets
+PhonePe
+Paytm
+PayPal
+site:fampay.in
+site:famapp.in
+site:piepay.in
+site:phonepe.com
+site:pay.google.com
+site:payments.google.com
+site:wallet.google.com
+site:paytm.com
+site:paytm.in
+site:bhimupi.org.in
+site:npci.org.in
+site:cred.club
+site:mobikwik.com
+site:freecharge.in
+site:amazon.in/amazonpay
+site:amazon.in/gp/payment
+site:amazon.in/cpe
+site:amazon.in/gp/sva
+site:paypal.com
+site:paypal.me
+site:wise.com
+site:sliceit.com
+site:api.razorpay.com
+site:checkout.razorpay.com
+site:dashboard.razorpay.com
+site:pages.razorpay.com
+site:rzp.io
+site:payu.in
+site:billdesk.com
+site:ccavenue.com
+site:payments.cashfree.com
+site:merchant.cashfree.com
+site:instamojo.com
+site:juspay.in
+site:checkout.stripe.com
+site:dashboard.stripe.com
+site:buy.stripe.com
+site:invoice.stripe.com
+
+# --- investing and crypto
+Exodus
+Ledger Live
+Ledger Wallet
+Electrum
+Trezor Suite
+Binance
+site:groww.in
+site:upstox.com
+site:indmoney.com
+site:zerodha.com
+site:angelone.in
+site:dhan.co
+site:metamask.io
+site:coindcx.com
+site:coinswitch.co
+site:wazirx.com
+site:binance.com
+site:coinbase.com
+site:delta.exchange
+
+# --- government ID and papers
+DigiLocker
+UMANG
+mAadhaar
+site:uidai.gov.in
+site:digilocker.gov.in
+site:meripehchaan.gov.in
+site:umang.gov.in
+site:passportindia.gov.in
+site:incometax.gov.in
+site:onlineservices.nsdl.com
+site:protean-tinpan.com
+site:utiitsl.com
+site:parivahan.gov.in
+site:eci.gov.in
+site:abdm.gov.in
+site:epfindia.gov.in
+browser/DigiLocker
+browser/myAadhaar

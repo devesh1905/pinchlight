@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinchlight: click Windows by pinching the air</title>
+<meta name="description" content="Pinchlight lets you control Windows with one hand and the webcam you already have. Point, pinch to click, pull to scroll, flick to turn the page.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pinchlight">
+<meta property="og:description" content="Control Windows with one hand and the webcam you already have.">
+<meta property="og:url" content="https://devesh1905.github.io/pinchlight/">
+<meta property="og:image" content="https://devesh1905.github.io/pinchlight/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-tight-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="page.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="img/mark-light.svg" alt="" width="40" height="40">Pinchlight</a>
+  <a class="quiet" href="https://github.com/devesh1905/pinchlight">Code on GitHub</a>
+</div></header>
+
+<main id="main">
+<section class="top"><div class="hero wrap">
+  <h1>Click Windows by pinching the&nbsp;air</h1>
+  <div class="say">
+    <p>One hand and the webcam you already have. Point at something, pinch, and it is clicked.</p>
+    <a class="go" href="#install">Install it</a>
+  </div>
+  <figure>
+    <video id="film" src="img/film.mp4" poster="img/film.webp" width="1920" height="1080" muted playsinline controls preload="metadata" aria-label="Pinchlight on a real Windows desktop: a page of space pictures is scrolled, one picture is opened with a pinch, a flick turns the page, and the calculator works out seven times eight."></video>
+    <figcaption>A real browser and the real Windows calculator, really clicked by Pinchlight. The hand in the corner is scripted for this recording. No sound.</figcaption>
+  </figure>
+</div></section>
+
+<section class="moves wrap">
+  <h2>Three movements, and you know it</h2>
+  <ul>
+    <li><img src="img/click.webp" alt="The glass circle on the calculator, with the number beneath it pressed" width="960" height="640" loading="lazy">
+      <h3>Pinch to click</h3>
+      <p>A glass circle follows your hand and grows on what can be clicked. Touch thumb and finger together and it is. A small pinch is enough.</p></li>
+    <li><img src="img/scroll.webp" alt="A page of space pictures while it is scrolled; the bar at the top says Scroll" width="960" height="640" loading="lazy">
+      <h3>Pull to scroll</h3>
+      <p>Keep the fingers closed and move your hand up or down. The page follows, and runs on a little when you let go.</p></li>
+    <li><img src="img/page.webp" alt="The next part of the page after a flick; the bar at the top says Page" width="960" height="640" loading="lazy">
+      <h3>Flick to turn the page</h3>
+      <p>Flick your hand sideways, as if turning a page in a book. Windows gets Page Down, or Page Up the other way.</p></li>
+  </ul>
+</section>
+
+<section class="orange">
+  <div class="wrap refuse">
+    <div>
+      <h2>Some buttons stay with your mouse</h2>
+      <p>A pinch is easy to make by accident. So Pinchlight reads the name of a button before it clicks, and leaves the serious ones alone.</p>
+      <img src="img/bar-island-mouse.png" alt="The bar says: Use the mouse for this" width="243" height="45" loading="lazy">
+    </div>
+    <dl>
+      <dt>It never clicks</dt>
+      <dd>Send, pay, buy, delete, allow, install, log out, and their relatives. A button without any name. The cross that closes a window.</dd>
+      <dt>It only scrolls in</dt>
+      <dd>Terminals, code editors and remote desktops.</dd>
+      <dt>It picks nothing in</dt>
+      <dd>Banks, payment pages, password managers, sign-in codes and government ID. You can add your own windows to the list.</dd>
+      <dt>It steps back when</dt>
+      <dd>You move the mouse or type. Your hands on the desk always win.</dd>
+    </dl>
+    <p class="but">It goes by names, and names can mislead. Keep it away from anything you could not undo.</p>
+  </div>
+</section>
+
+<section class="camera">
+  <div class="wrap">
+    <h2>The camera sees you. Nobody else does</h2>
+    <p>Each picture becomes a few dots on your hand and is dropped at once. No picture is saved or sent, and Pinchlight itself never goes online. The camera stays off until you press play, a green light shows while it is on, and it goes off after three minutes without a hand.</p>
+  </div>
+</section>
+
+<section class="looks">
+  <div class="wrap">
+    <div class="choose">
+      <h2>A bar that suits your screen</h2>
+      <p>It sits at the top, tells you what it understood, and opens when the mouse rests on it.</p>
+      <fieldset>
+        <legend>Look of the bar</legend>
+        <label><input type="radio" name="look" value="island" checked>Island</label>
+        <label><input type="radio" name="look" value="glass">Glass</label>
+        <label><input type="radio" name="look" value="notch">Notch</label>
+        <label><input type="radio" name="look" value="dot">Dot</label>
+      </fieldset>
+      <div class="screens">
+        <div><img id="small" src="img/bar-island-on.png" alt="The bar while the camera is on" loading="lazy"></div>
+        <div><img id="open" src="img/bar-island-open.png" alt="The open bar: one hand or eyes and hand, speed, stop" loading="lazy"></div>
+      </div>
+    </div>
+    <figure>
+      <img src="img/settings.png" alt="The settings: look of the bar, one hand or eyes and hand, speed, pinch size, cursor size, and whether a pinch clicks or only shows" width="450" height="901" loading="lazy">
+      <figcaption>The settings open from the icon beside the clock.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="numbers">
+  <div class="wrap">
+    <h2>How good is it today?</h2>
+    <p>Measured on one laptop, with one person. Nobody else has been measured yet.</p>
+    <table>
+      <tbody>
+        <tr><th scope="row">Small pinches that counted</th><td>94 of 100</td></tr>
+        <tr><th scope="row">Things a pinch would click on three pages of YouTube, GitHub and Wikipedia</th><td>252 of 261</td></tr>
+        <tr><th scope="row">From an understood pinch to the click, on a web page</th><td>about 50 ms</td></tr>
+        <tr><th scope="row">Pinches nobody meant, in ten minutes of work in front of the camera</th><td>36</td></tr>
+      </tbody>
+    </table>
+    <div class="after">
+    <p>The last line is the weak spot. It was counted without the pause while you type or use the mouse, and a larger pinch size brings it down to 27.</p>
+    <p><strong>Not there yet:</strong> double click, right click and dragging on the real desktop. Eyes and hand together works, but it is an experiment: it needs an NVIDIA card and a minute of teaching.</p>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <div>
+    <h2>Install it</h2>
+    <p>You need Windows 10 or 11, a webcam, <a href="https://www.python.org/downloads/">Python 3.11 or newer</a> and <a href="https://git-scm.com/downloads/win">Git</a>. Paste the commands into PowerShell.</p>
+    <p class="specs">64-bit PC, graphics with OpenGL 3.3, a webcam with 30 pictures a second, about 250 MB of free space besides Python. One hand needs no separate graphics card. Runs smoothly on an Intel Core 5 210H with 16 GB of memory; slower PCs have not been tried.</p>
+    </div>
+    <div>
+    <div class="code"><pre tabindex="0" aria-label="Commands to install"><code id="commands">git clone https://github.com/devesh1905/pinchlight
+cd pinchlight
+python -m pip install .
+python -m pinchlight</code></pre><button type="button" id="copy" hidden>Copy</button></div>
+    <p>A bar appears at the top of the screen. Rest the mouse on it, press play, and hold up a hand.</p>
+    <p>Want to practise first, where nothing real can be clicked? Run <code>python -m pinchlight.practice board</code>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/mark-light.svg" alt="" width="36" height="36">Pinchlight</a>
+    <p>Pinchlight is free under the <a href="https://github.com/devesh1905/pinchlight/blob/main/LICENSE">MIT licence</a>. Hand and face models by Google, Apache 2.0. Icons by Phosphor, MIT. Typeface Inter Tight, OFL. Space pictures in the film: ESA/Webb, NASA and CSA, <a href="https://esawebb.org/copyright/">CC BY 4.0</a>. Lake: <a href="https://unsplash.com/photos/mountain-ranges-near-lake-twG_u1iugdA">Kathrine Coonjohn</a>. <a href="https://github.com/devesh1905/pinchlight/blob/main/THIRD_PARTY.md">All licences</a></p>
+  </div>
+</footer>
+</body>
+</html>
