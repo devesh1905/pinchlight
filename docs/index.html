@@ -30,7 +30,8 @@
   <h1>Click Windows by pinching the&nbsp;air</h1>
   <div class="say">
     <p>One hand and the webcam you already have. Point at something, pinch, and it is clicked.</p>
-    <a class="go" href="#install">Install it</a>
+    <a class="go" href="https://github.com/devesh1905/pinchlight/releases/latest/download/Pinchlight-Setup.exe">Download for Windows</a>
+    <p class="free">Free, 56 MB, for 64-bit Windows 10 or 11. <a href="#install">How to install</a></p>
   </div>
   <figure>
     <video id="film" src="img/film.mp4" poster="img/film.webp" width="1920" height="1080" muted playsinline controls preload="metadata" aria-label="Pinchlight on a real Windows desktop: a page of space pictures is scrolled, one picture is opened with a pinch, a flick turns the page, and the calculator works out seven times eight."></video>
@@ -128,16 +129,25 @@
   <div class="wrap">
     <div>
     <h2>Install it</h2>
-    <p>You need Windows 10 or 11, a webcam, <a href="https://www.python.org/downloads/">Python 3.11 or newer</a> and <a href="https://git-scm.com/downloads/win">Git</a>. Paste the commands into PowerShell.</p>
-    <p class="specs">64-bit PC, graphics with OpenGL 3.3, a webcam with 30 pictures a second, about 250 MB of free space besides Python. One hand needs no separate graphics card. Runs smoothly on an Intel Core 5 210H with 16 GB of memory; slower PCs have not been tried.</p>
+    <a class="go" href="https://github.com/devesh1905/pinchlight/releases/latest/download/Pinchlight-Setup.exe">Download for Windows</a>
+    <p class="specs">64-bit Windows 10 or 11, graphics with OpenGL 3.3, a webcam with 30 pictures a second, about 250 MB of free space. No separate graphics card needed. Runs smoothly on an Intel Core 5 210H with 16 GB of memory; slower PCs have not been tried.</p>
     </div>
     <div>
-    <div class="code"><pre tabindex="0" aria-label="Commands to install"><code id="commands">git clone https://github.com/devesh1905/pinchlight
+    <ol>
+      <li>Open the file you downloaded and press Install. Everything it needs comes along.</li>
+      <li>Windows may say it does not know this program yet, because the setup is not signed. Press “More info”, then “Run anyway”.</li>
+      <li>A bar appears at the top of the screen. Rest the mouse on it, press play, and hold up a hand.</li>
+    </ol>
+    <p>To remove it, use Installed apps in the Windows settings, like any other program.</p>
+    <details>
+      <summary>Prefer to run it from the code?</summary>
+      <p>You need <a href="https://www.python.org/downloads/">Python 3.11 or newer</a> and <a href="https://git-scm.com/downloads/win">Git</a>. Paste this into PowerShell:</p>
+      <div class="code"><pre tabindex="0" aria-label="Commands to install"><code id="commands">git clone https://github.com/devesh1905/pinchlight
 cd pinchlight
 python -m pip install .
 python -m pinchlight</code></pre><button type="button" id="copy" hidden>Copy</button></div>
-    <p>A bar appears at the top of the screen. Rest the mouse on it, press play, and hold up a hand.</p>
-    <p>Want to practise first, where nothing real can be clicked? Run <code>python -m pinchlight.practice board</code>.</p>
+      <p>To practise first, where nothing real can be clicked, run <code>python -m pinchlight.practice board</code>.</p>
+    </details>
     </div>
   </div>
 </section>

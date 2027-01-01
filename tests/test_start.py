@@ -35,3 +35,25 @@ def test_one_hand_never_loads_pytorch():
 def test_an_unknown_word_is_refused():
     r = subprocess.run([sys.executable, "-m", "pinchlight", "nose"], capture_output=True, text=True)
     assert r.returncode and "hand|eyes" in r.stderr
+
+
+def test_only_one_runs_and_it_leaves_when_asked():
+    import threading
+    import time
+    from pinchlight import once
+    name = f"Local\\pinchlight-test-{time.time_ns()}"
+    assert once.leave(name)                                 # nobody there
+    a = once.Once(name)
+    b = once.Once(name)
+    assert a.first and not b.first and not a.asked
+    b.close()
+
+    def work():
+        end = time.monotonic() + 5
+        while not a.asked and time.monotonic() < end:
+            time.sleep(.01)
+        a.close()
+    t = threading.Thread(target=work)
+    t.start()
+    assert once.leave(name, 8) and not once.runs(name)
+    t.join()

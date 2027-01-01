@@ -18,7 +18,18 @@ Everything runs on your own PC. No picture is saved, and nothing is sent.
 
 ## Install
 
-You need Windows 10 or 11, a webcam, [Python 3.11 or newer](https://www.python.org/downloads/) and [Git](https://git-scm.com/downloads/win). In PowerShell:
+**[Download Pinchlight for Windows](https://github.com/devesh1905/pinchlight/releases/latest/download/Pinchlight-Setup.exe)**, open the file and press Install. Everything it needs comes along; you need neither Python nor administrator rights.
+
+Windows may say it does not know this program yet, because the setup is not signed. Press "More info", then "Run anyway".
+
+A small bar appears at the top of the screen. Rest the mouse on it and press play: only then does the camera go on. Hold one hand up, palm to the screen, about where you would wave.
+
+<sub>Needs 64-bit Windows 10 or 11, graphics with OpenGL 3.3, a webcam with 30 pictures a second, and about 250 MB of free space. One hand needs no separate graphics card. Runs smoothly on an Intel Core 5 210H with 16 GB of memory; slower PCs have not been tried.</sub>
+
+<details>
+<summary>Run it from the code instead</summary>
+
+You need [Python 3.11 or newer](https://www.python.org/downloads/) and [Git](https://git-scm.com/downloads/win). In PowerShell:
 
 ```powershell
 git clone https://github.com/devesh1905/pinchlight
@@ -27,15 +38,15 @@ python -m pip install .
 python -m pinchlight
 ```
 
-A small bar appears at the top of the screen. Rest the mouse on it and press play: only then does the camera go on. Hold one hand up, palm to the screen, about where you would wave.
-
-<sub>Needs a 64-bit PC, graphics with OpenGL 3.3, a webcam with 30 pictures a second, and about 250 MB of free space besides Python. One hand needs no separate graphics card. Runs smoothly on an Intel Core 5 210H with 16 GB of memory; slower PCs have not been tried.</sub>
-
 To practise first, where nothing real can be clicked:
 
 ```powershell
 python -m pinchlight.practice board
 ```
+
+The setup program is made by `python setup/build.py`, with [NSIS](https://nsis.sourceforge.io).
+
+</details>
 
 ## What your hand can do
 

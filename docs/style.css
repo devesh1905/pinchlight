@@ -86,6 +86,13 @@ td { font-weight: 600; letter-spacing: -.035em; text-align: right; white-space: 
 .install .wrap { padding-block: clamp(4rem, 7vw, 6rem) 4rem; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.5rem clamp(2rem, 6vw, 6rem); }
 .install p { margin-top: 1rem; }
 .install .specs { font-size: .9375rem; color: #b4b4b2; max-width: 30em; }
+.say .free { margin-top: .9rem; font-size: 1rem; color: #b4b4b2; }
+.install ol { margin: 0; padding-left: 1.4em; max-width: 36em; font-size: 1.25rem; line-height: 1.45; }
+.install li + li { margin-top: .8rem; }
+.install li::marker { color: var(--orange); font-weight: 600; }
+details { margin-top: 2rem; }
+summary { display: inline-block; padding-block: .6rem; cursor: pointer; text-decoration: underline; text-underline-offset: .18em; }
+details .code { margin-top: 1rem; }
 .install .wrap > div:last-child { padding-top: .5rem; }
 .code { position: relative; margin-bottom: 1.5rem; }
 pre { padding: 1.4rem 1.5rem; border-radius: 12px; background: var(--coal); overflow-x: auto; }
@@ -103,7 +110,7 @@ footer p { font-size: 1.0625rem; }
 @media (max-width: 40rem) {
   .screens { grid-template-columns: minmax(0, 1fr); }
   .screens div:first-child { height: 7rem; }
-  .say p { font-size: 1.25rem; }
+  .say p:not(.free) { font-size: 1.25rem; }
   #copy { position: static; margin-top: .75rem; }
   p code { white-space: normal; }
 }

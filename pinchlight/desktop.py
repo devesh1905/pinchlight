@@ -224,7 +224,8 @@ def learned(screen, folder):
     return plain if plain.ready else None
 
 
-def main(way=None):
+def main(way=None, asked=lambda: False):
+    """asked(): is this program to leave?"""
     import tkinter as tk
     from . import bar as bars
     from . import glass
@@ -392,6 +393,8 @@ def main(way=None):
         nonlocal turned
         try:
             t = time.perf_counter()
+            if asked():
+                wishes.append(("quit", None))
             while wishes:
                 wish(*wishes.popleft())
             if t - turned > .012:
